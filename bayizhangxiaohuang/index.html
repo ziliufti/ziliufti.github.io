@@ -1,0 +1,1055 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小黄人短视频_小黄人短视频制作教学_小黄人短视频素材模板</title>
+<meta name="description" content="小黄人短视频官方品牌站，提供小黄人短视频制作教程、搞笑素材模板、竖屏剪辑技巧与创作者社区，聚合超清小黄人短视频案例与热门玩法。">
+<meta name="keywords" content="小黄人短视频,小黄人短视频制作,小黄人短视频素材,小黄人短视频模板,小黄人短视频教程">
+<meta name="author" content="小黄人短视频">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="小黄人短视频_小黄人短视频制作教学_小黄人短视频素材模板">
+<meta property="og:description" content="小黄人短视频品牌站：官方教程、素材库、模板库与创作者社区，助你高效产出有趣的小黄人短视频。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#ffc61a;
+  --brand-deep:#e8a800;
+  --brand-ink:#2b2606;
+  --ink:#22261f;
+  --ink-2:#4a5241;
+  --line:#e2e5dc;
+  --bg:#f7f8f4;
+  --card:#ffffff;
+  --sky:#2f6fed;
+  --ok:#1f8a4c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,40,28,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--sky);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,28px)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:16px;min-height:66px;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;letter-spacing:.5px;
+  color:var(--brand-ink);
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:radial-gradient(circle at 30% 25%,#fff3a8,var(--brand) 55%,var(--brand-deep));
+  display:grid;place-items:center;font-size:1.1rem;box-shadow:0 4px 12px rgba(232,168,0,.35);
+  flex:0 0 auto;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+.nav a{
+  padding:8px 12px;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:#fff6d6;color:var(--brand-ink)}
+.nav a[aria-current="true"]{background:var(--brand);color:var(--brand-ink);font-weight:600}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;font-size:.9rem;cursor:pointer;color:var(--ink);
+}
+.search-box{display:flex;align-items:center;gap:6px;margin-left:8px}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.9rem;
+  width:170px;background:#fff;color:var(--ink);transition:border-color .2s,width .2s;
+}
+.search-box input:focus{border-color:var(--brand-deep);width:200px}
+.search-box button{
+  border:0;background:var(--brand);color:var(--brand-ink);font-weight:700;
+  border-radius:999px;padding:8px 14px;cursor:pointer;font-size:.88rem;
+  transition:transform .18s,background .2s;
+}
+.search-box button:hover{background:var(--brand-deep);transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    linear-gradient(135deg,#fffdf2 0%,#fff7d8 45%,#e8f0ff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:260px;
+  background:radial-gradient(ellipse at center,rgba(255,198,26,.28),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,48px);align-items:center;padding:clamp(32px,5vw,64px) 0}
+.hero-tag{
+  display:inline-block;background:var(--brand-ink);color:var(--brand);
+  font-size:.78rem;letter-spacing:2px;padding:5px 12px;border-radius:999px;margin-bottom:14px;font-weight:600;
+}
+.hero h1{margin-bottom:.4em}
+.hero h1 span{color:var(--brand-deep)}
+.hero-lead{color:var(--ink-2);font-size:1.02rem;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:13px 26px;border-radius:999px;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:var(--brand-ink);box-shadow:0 8px 20px rgba(232,168,0,.32)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand-deep);transform:translateY(-2px)}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-media img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:10px 14px;font-size:.82rem;color:var(--ink);box-shadow:var(--shadow);
+}
+.hero-badge strong{color:var(--brand-deep)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:0 0 clamp(28px,4vw,48px)}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px;text-align:center;transition:transform .2s,box-shadow .2s;
+}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep);letter-spacing:.5px}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* section */
+.section{padding:clamp(38px,6vw,72px) 0}
+.section-head{max-width:720px;margin-bottom:clamp(20px,3vw,34px)}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand-deep);
+  font-weight:700;margin-bottom:8px;text-transform:uppercase;
+}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 16px;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-deep);color:var(--brand-ink)}
+.chip.active{background:var(--brand-ink);color:var(--brand);border-color:var(--brand-ink);font-weight:600}
+
+/* cards grid */
+.grid{display:grid;gap:clamp(16px,2.4vw,26px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0d79a}
+.card-media{position:relative;overflow:hidden;background:#eef1e9}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:12px;left:12px;background:rgba(43,38,6,.82);color:var(--brand);
+  font-size:.75rem;padding:4px 10px;border-radius:999px;font-weight:600;
+}
+.card-body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{margin:0}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-meta{font-size:.8rem;color:#8a9382}
+.card-foot{
+  display:flex;align-items:center;gap:10px;padding:0 18px 18px;margin-top:auto;
+}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);display:inline-flex;align-items:center;gap:6px;
+  transition:background .2s,color .2s,border-color .2s,transform .18s;
+}
+.icon-btn:hover{border-color:var(--brand-deep);transform:translateY(-1px)}
+.icon-btn.liked{background:#fff2cc;border-color:var(--brand-deep);color:#8a5b00;font-weight:700}
+.icon-btn.saved{background:#e8f0ff;border-color:var(--sky);color:#1b4bb8;font-weight:700}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{
+  background:#fffdf4;border:1px solid #f1e3b4;border-radius:var(--radius);padding:22px;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:22px;width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:var(--brand-ink);font-weight:800;display:grid;place-items:center;
+  box-shadow:0 6px 14px rgba(232,168,0,.35);
+}
+.step h3{font-size:1.02rem;margin-top:6px}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,44px);align-items:center}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.feature-list{list-style:none;padding:0;margin:18px 0 0}
+.feature-list li{
+  display:flex;gap:10px;align-items:flex-start;margin-bottom:12px;font-size:.95rem;color:var(--ink-2);
+}
+.feature-list li::before{
+  content:"";flex:0 0 auto;width:20px;height:20px;margin-top:5px;border-radius:6px;
+  background:var(--brand);box-shadow:inset 0 0 0 4px #fff7d8;
+}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:16px 18px;font-weight:600;list-style:none;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+  transition:background .2s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:#fffdf2}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--brand-deep);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq .faq-body{padding:0 18px 18px;color:var(--ink-2);font-size:.94rem}
+
+/* subscribe / cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand-ink),#3a3310 70%);
+  color:#fff;border-radius:24px;padding:clamp(26px,4vw,46px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin-bottom:.4em}
+.cta p{color:#e9e4c9;margin-bottom:0}
+.cta-form{display:flex;gap:10px;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 200px;min-width:180px;border:1px solid #57502a;background:#241f07;color:#fff;
+  border-radius:999px;padding:13px 18px;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#b9b28c}
+.form-note{font-size:.8rem;color:#c8c19b;margin-top:10px;min-height:1.4em}
+
+/* author modal & toast */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,22,16,.55);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:20px;
+}
+.modal-backdrop.open{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:440px;width:100%;padding:26px;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);position:relative;
+}
+.modal h3{margin-top:0}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal-close{
+  position:absolute;top:14px;right:16px;border:0;background:#f2f4ee;border-radius:50%;
+  width:32px;height:32px;cursor:pointer;font-size:1rem;color:var(--ink);
+}
+.avatar-row{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.avatar-row img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-ink);color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#20241c;color:#c9cec2;padding:clamp(34px,5vw,56px) 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:12px}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:8px;font-size:.9rem}
+.site-footer a:hover{color:var(--brand)}
+.footer-bottom{
+  border-top:1px solid #343a2c;margin-top:26px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.83rem;color:#98a08d;
+}
+.totop{
+  position:fixed;right:18px;bottom:20px;z-index:70;border:0;cursor:pointer;
+  width:46px;height:46px;border-radius:50%;background:var(--brand);color:var(--brand-ink);
+  font-size:1.1rem;font-weight:800;box-shadow:0 8px 20px rgba(232,168,0,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+
+.empty-hint{
+  display:none;padding:22px;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--ink-2);background:#fff;font-size:.92rem;
+}
+.empty-hint.show{display:block}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .header-inner{min-height:58px}
+  .nav-toggle{display:block}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;gap:2px;
+    padding:8px 0 14px;order:5;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:11px 14px;border-radius:10px}
+  .search-box{margin:0 0 8px;width:100%}
+  .search-box input{flex:1;width:auto}
+  .search-box input:focus{width:auto}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media img{aspect-ratio:16/10}
+  .split{grid-template-columns:1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .btn{padding:12px 20px;font-size:.92rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"小黄人短视频",
+      "description":"小黄人短视频官方品牌站，提供小黄人短视频制作教程、素材模板、竖屏剪辑技巧与创作者社区。",
+      "url":"https://www.xiaohuangren-video.example/"
+    },
+    {
+      "@type":"WebSite",
+      "name":"小黄人短视频",
+      "url":"https://www.xiaohuangren-video.example/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.xiaohuangren-video.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"小黄人短视频适合零基础创作者吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"适合。小黄人短视频的模板库提供固定节奏和字幕位，只需替换素材即可导出成片，零基础也能在半小时内完成第一条作品。"}
+        },
+        {
+          "@type":"Question",
+          "name":"制作小黄人短视频需要哪些素材？",
+          "acceptedAnswer":{"@type":"Answer","text":"需要角色贴图、音效包、片头片尾与字幕条。品牌站的素材区按场景、情绪、时长分类，可一键下载并配套版权说明。"}
+        },
+        {
+          "@type":"Question",
+          "name":"小黄人短视频的最佳时长是多少？",
+          "acceptedAnswer":{"@type":"Answer","text":"多数观众在竖屏信息流中停留时间为15至45秒，小黄人短视频建议前3秒抛出笑点，主体控制在20至35秒以便重复播放。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="小黄人短视频 首页">
+      <span class="logo-mark" aria-hidden="true">👓</span>
+      <span>小黄人短视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#toolkit" class="nav-link">制作教程</a>
+      <a href="#works" class="nav-link">作品案例</a>
+      <a href="#templates" class="nav-link">素材模板</a>
+      <a href="#tips" class="nav-link">剪辑技巧</a>
+      <a href="#faq" class="nav-link">常见问题</a>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索作品或模板" aria-label="搜索作品或模板">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-tag">小黄人短视频 · 官方品牌站</span>
+      <h1>把一张小黄人短视频，做成<span>人人都想转发</span>的作品</h1>
+      <p class="hero-lead">小黄人短视频是面向竖屏时代的趣味内容品牌。我们用统一角色、固定节奏与可复用模板，帮创作者把零散灵感变成结构清晰、情绪饱满的小黄人短视频，让每一条作品都拥有可识别的前三秒。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#templates">浏览素材模板</a>
+        <a class="btn btn-ghost" href="#samples">观看精选案例</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1531259683007-016a7b628fc3?w=1200&q=80" alt="创作者在工作台前剪辑一段小黄人短视频，屏幕上是竖屏分镜与黄色角色素材" loading="eager">
+      <div class="hero-badge">本周新增 <strong>128</strong> 套小黄人短视频模板</div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>2.6万+</b><span>已上线视频</span></div>
+      <div class="stat"><b>8400</b><span>授权创作者</span></div>
+      <div class="stat"><b>15-45s</b><span>黄金时长区间</span></div>
+      <div class="stat"><b>98%</b><span>模板可商用</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLKIT -->
+<section class="section" id="toolkit">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">制作流程</span>
+      <h2>小黄人短视频四步制作法，从灵感到发布</h2>
+      <p>我们把小黄人短视频的生产拆成四个稳定环节，每一步都配有对应工具与检查清单。流程跑通一次，后面每一条小黄人短视频的产出时间可以压缩到四十分钟以内。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>定情绪</h3>
+        <p>先明确这条小黄人短视频要传递的情绪：搞笑、治愈、反差还是共鸣。情绪决定镜头时长与音效密度，也决定观众会不会看完。</p>
+      </article>
+      <article class="step">
+        <h3>选结构</h3>
+        <p>从起承转合、反转梗、对白短剧三种结构中选一种。小黄人短视频的信息量小，结构越简单，笑点越容易被记住。</p>
+      </article>
+      <article class="step">
+        <h3>填素材</h3>
+        <p>用素材库中的角色贴图、动作片段与音效包替换模板占位。所有素材都标注分辨率与授权范围，避免二次发布时出现问题。</p>
+      </article>
+      <article class="step">
+        <h3>调节奏</h3>
+        <p>把每个镜头压到1.5至3秒，笑点前留半秒空白，字幕与音效对齐关键帧。节奏是小黄人短视频最容易被忽视也最致命的环节。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WORKS with filter -->
+<section class="section alt" id="works">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">作品案例</span>
+      <h2>精选小黄人短视频案例，看看同行怎么拍</h2>
+      <p>下面这些案例来自品牌站的创作者投稿。你可以按类型筛选，也可以用右上角搜索框直接查找某个关键词。每一条都附有完整分镜说明与数据表现。</p>
+    </div>
+    <div class="chips" id="filterChips" role="tablist" aria-label="作品类型筛选">
+      <button class="chip active" data-filter="all" type="button">全部</button>
+      <button class="chip" data-filter="搞笑" type="button">搞笑短剧</button>
+      <button class="chip" data-filter="教学" type="button">教程讲解</button>
+      <button class="chip" data-filter="日常" type="button">日常记录</button>
+      <button class="chip" data-filter="测评" type="button">道具测评</button>
+    </div>
+
+    <div class="grid grid-3" id="worksGrid">
+      <article class="card" data-cat="搞笑" data-title="办公室摸鱼的小黄人短视频">
+        <div class="card-media">
+          <span class="card-tag">搞笑短剧</span>
+          <img src="https://images.unsplash.com/photo-1574263867128-a3d5c1b1deae?w=800&q=80" alt="办公室场景中拍摄的小黄人短视频，桌面摆着黄色角色玩偶和分镜草图" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>办公室摸鱼名场面</h3>
+          <p>用三个镜头完成一次偷懒被抓的反转，前2秒埋下伏笔，结尾音效收得干脆，是典型的短平快小黄人短视频结构。</p>
+          <div class="card-meta">时长 22 秒 · 完播率 71%</div>
+        </div>
+        <div class="card-foot">
+          <button class="icon-btn like-btn" type="button" data-count="328"><span>♥</span><span class="num">328</span></button>
+          <button class="icon-btn save-btn" type="button"><span>☆</span><span class="label">收藏</span></button>
+          <button class="icon-btn share-btn" type="button">分享</button>
+          <button class="icon-btn author-btn" type="button">作者</button>
+        </div>
+      </article>
+
+      <article class="card" data-cat="教学" data-title="小黄人短视频字幕排版教学">
+        <div class="card-media">
+          <span class="card-tag">教程讲解</span>
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=800&q=80" alt="手机剪辑界面展示小黄人短视频字幕排版与黄色关键词高亮效果" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>字幕排版三秒看懂</h3>
+          <p>讲解小黄人短视频的字幕字号、描边与安全区设置，重点演示如何在竖屏下方三分之一处放置关键词。</p>
+          <div class="card-meta">时长 45 秒 · 收藏率 19%</div>
+        </div>
+        <div class="card-foot">
+          <button class="icon-btn like-btn" type="button" data-count="512"><span>♥</span><span class="num">512</span></button>
+          <button class="icon-btn save-btn" type="button"><span>☆</span><span class="label">收藏</span></button>
+          <button class="icon-btn share-btn" type="button">分享</button>
+          <button class="icon-btn author-btn" type="button">作者</button>
+        </div>
+      </article>
+
+      <article class="card" data-cat="日常" data-title="宠物合拍小黄人短视频">
+        <div class="card-media">
+          <span class="card-tag">日常记录</span>
+          <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=800&q=80" alt="在客厅里与宠物合拍小黄人短视频，地面摆着黄色道具与手机支架" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>猫咪抢镜的一镜到底</h3>
+          <p>一次真实意外成就的小黄人短视频，创作者保留原始收音，反而增强了生活感，评论区互动率显著高于平均。</p>
+          <div class="card-meta">时长 18 秒 · 点赞 1.2k</div>
+        </div>
+        <div class="card-foot">
+          <button class="icon-btn like-btn" type="button" data-count="1204"><span>♥</span><span class="num">1204</span></button>
+          <button class="icon-btn save-btn" type="button"><span>☆</span><span class="label">收藏</span></button>
+          <button class="icon-btn share-btn" type="button">分享</button>
+          <button class="icon-btn author-btn" type="button">作者</button>
+        </div>
+      </article>
+
+      <article class="card" data-cat="测评" data-title="手机稳定器拍摄小黄人短视频">
+        <div class="card-media">
+          <span class="card-tag">道具测评</span>
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80" alt="手持稳定器与手机组合用于拍摄小黄人短视频，背景为黄色桌面" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>三款稳定器实拍对比</h3>
+          <p>同一段走位用三种设备各拍一次，对比小黄人短视频在运镜中的抖动与裁切损失，给出不同预算下的推荐顺序。</p>
+          <div class="card-meta">时长 38 秒 · 转发 460</div>
+        </div>
+        <div class="card-foot">
+          <button class="icon-btn like-btn" type="button" data-count="287"><span>♥</span><span class="num">287</span></button>
+          <button class="icon-btn save-btn" type="button"><span>☆</span><span class="label">收藏</span></button>
+          <button class="icon-btn share-btn" type="button">分享</button>
+          <button class="icon-btn author-btn" type="button">作者</button>
+        </div>
+      </article>
+
+      <article class="card" data-cat="搞笑" data-title="地铁通勤小黄人短视频反差梗">
+        <div class="card-media">
+          <span class="card-tag">搞笑短剧</span>
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=800&q=80" alt="通勤路上拍摄的小黄人短视频，画面左侧为车厢扶手与黄色背包" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>通勤两小时的反差</h3>
+          <p>正面拍与侧面拍交替剪辑，用同一段台词制造两种解读，是小黄人短视频中成本最低、复现度最高的反差结构。</p>
+          <div class="card-meta">时长 26 秒 · 完播率 66%</div>
+        </div>
+        <div class="card-foot">
+          <button class="icon-btn like-btn" type="button" data-count="403"><span>♥</span><span class="num">403</span></button>
+          <button class="icon-btn save-btn" type="button"><span>☆</span><span class="label">收藏</span></button>
+          <button class="icon-btn share-btn" type="button">分享</button>
+          <button class="icon-btn author-btn" type="button">作者</button>
+        </div>
+      </article>
+
+      <article class="card" data-cat="教学" data-title="小黄人短视频音效下载与授权">
+        <div class="card-media">
+          <span class="card-tag">教程讲解</span>
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=800&q=80" alt="耳机与调音台设备特写，用于讲解小黄人短视频音效选择与授权" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>音效库的正确用法</h3>
+          <p>梳理常见音效的情绪对应关系，说明如何在长片中只保留三次关键音效，避免小黄人短视频被连续提示音淹没。</p>
+          <div class="card-meta">时长 41 秒 · 收藏率 15%</div>
+        </div>
+        <div class="card-foot">
+          <button class="icon-btn like-btn" type="button" data-count="366"><span>♥</span><span class="num">366</span></button>
+          <button class="icon-btn save-btn" type="button"><span>☆</span><span class="label">收藏</span></button>
+          <button class="icon-btn share-btn" type="button">分享</button>
+          <button class="icon-btn author-btn" type="button">作者</button>
+        </div>
+      </article>
+    </div>
+    <p class="empty-hint" id="emptyHint">没有找到匹配的小黄人短视频作品，换个关键词试试，比如「字幕」「音效」或「日常」。</p>
+  </div>
+</section>
+
+<!-- TEMPLATES SPLIT -->
+<section class="section" id="templates">
+  <div class="wrap split">
+    <div class="split-media">
+      <img src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=900&q=80" alt="模板库界面截图，展示小黄人短视频的多款竖屏模板与黄色主题配色" loading="lazy">
+    </div>
+    <div>
+      <span class="eyebrow">素材与模板</span>
+      <h2>小黄人短视频模板库：把重复劳动交给系统</h2>
+      <p>模板库按场景、情绪与时长三维度分类，每条模板都内置字幕位、音效轨与导出预设。你只需要替换素材，小黄人短视频的排版和节奏会自动对齐。</p>
+      <ul class="feature-list">
+        <li>片头片尾组件可单独替换，保留品牌识别度</li>
+        <li>字幕样式一键套用，自动避开平台 UI 遮挡区域</li>
+        <li>导出预设覆盖常见竖屏分辨率与码率</li>
+        <li>所有素材提供授权说明，团队协作时可留痕</li>
+      </ul>
+      <div class="hero-actions">
+        <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="submitBtn" type="button">投稿我的作品</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SAMPLES / TIPS -->
+<section class="section alt" id="tips">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">剪辑要点</span>
+      <h2>让小黄人短视频更耐看的五个细节</h2>
+      <p>同样一段素材，这些细节处理得好，完播率和互动率会有明显差别。经验来自品牌站两千余条小黄人短视频的复盘记录。</p>
+    </div>
+    <div class="grid grid-3" id="samples">
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=800&q=80" alt="创作者使用手机查看小黄人短视频的前三秒画面构图" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>前三秒必须给信息</h3>
+          <p>观众滑动速度极快，小黄人短视频的首屏需要同时给出角色、冲突和可视文字，让人一眼知道接下来会发生什么。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1500634245200-e5245c7574ef?w=800&q=80" alt="剪辑时间线上密集的剪切点，展示小黄人短视频的短镜头节奏" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>镜头别超过三秒</h3>
+          <p>小黄人短视频依赖节奏推进，单个镜头过长会稀释笑点。把镜头切成短段，配合轻微推拉，画面会更抓人。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1526947425960-945c6e72858f?w=800&q=80" alt="黄色主题配色色卡与屏幕截图对照，用于小黄人短视频色彩统一参考" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>色彩统一才有记忆点</h3>
+          <p>以明黄为主色、深棕为文字色，整套小黄人短视频保持同一色调，用户在信息流里最容易识别。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&q=80" alt="幕后团队围坐讨论小黄人短视频剧本与分镜安排" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>结尾留提问比留口号有效</h3>
+          <p>把最后两秒留给一个轻问题，引导评论。许多高互动的小黄人短视频都是靠评论区二次发酵起来的。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?w=800&q=80" alt="手机数据面板显示小黄人短视频的完播率与互动数据曲线" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>发布后看三个指标</h3>
+          <p>重点观察前三秒跳出率、平均播放时长与评论关键词。它们比总播放量更能反映小黄人短视频的真实质量。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=800&q=80" alt="录音间内为小黄人短视频录制拟音与拟声素材的近景" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>自己录环境音更真实</h3>
+          <p>在小黄人短视频中混入一点真实环境声，会比纯音乐堆叠更有现场感，尤其适合日常记录类作品。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / STORY -->
+<section class="section" id="about">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">品牌故事</span>
+      <h2>我们希望小黄人短视频成为创作者的通用语言</h2>
+      <p>小黄人短视频起始于一次关于「如何让剪辑更快」的讨论。我们发现，大量时间花在了重复的排版、找音效和试节奏上。于是我们把常见做法沉淀为模板与素材包，让小黄人短视频的制作从偏手工的个体劳动，变成可复制的方法。</p>
+      <p>今天的品牌站每天更新模板与案例。无论是想记录生活的个人，还是需要稳定产出内容的团队，都可以用同一套小黄人短视频流程完成从策划到发布的全过程。我们坚持一件事：让工具退到幕后，把注意力还给创意本身。</p>
+      <ul class="feature-list">
+        <li>原创素材与模板持续更新，覆盖大多数日常选题</li>
+        <li>案例拆解公开分镜，方便对照学习与二次创作</li>
+        <li>投稿通过审核后进入作品库，获得展示与数据反馈</li>
+      </ul>
+    </div>
+    <div class="split-media">
+      <img src="https://images.unsplash.com/photo-1517457210348-70306939a60a?w=900&q=80" alt="小黄人短视频团队在工作室讨论内容选题与拍摄安排" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section alt" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于小黄人短视频，创作者最常问的问题</h2>
+      <p>如果下面的问题没有覆盖你的疑问，可以通过页面底部的联系入口反馈。我们会在工作日内回复并补充到问题库。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>小黄人短视频适合零基础拍摄者吗？</summary>
+        <div class="faq-body">适合。模板库内置固定节奏与字幕位，只需替换素材即可导出成片。绝大多数零基础用户在熟悉流程后，半小时内就能完成第一条小黄人短视频。</div>
+      </details>
+      <details>
+        <summary>制作小黄人短视频需要哪些素材？</summary>
+        <div class="faq-body">基础组合包括角色贴图、动作片段、音效包、片头片尾与字幕条。素材区按场景、情绪和时长分类，并提供授权说明，下载后可安心用于发布。</div>
+      </details>
+      <details>
+        <summary>小黄人短视频的推荐时长是多少？</summary>
+        <div class="faq-body">竖屏信息流里，15 至 45 秒是多数观众愿意停留的区间。建议前 3 秒抛出笑点或冲突，主体控制在 20 至 35 秒，方便重复播放提升完播率。</div>
+      </details>
+      <details>
+        <summary>素材与模板可以商用吗？</summary>
+        <div class="faq-body">品牌站内标注「可商用」的素材支持商业平台发布与品牌合作。含有人物肖像或第三方曲目的素材会单独注明限制，使用前请查看对应授权页。</div>
+      </details>
+      <details>
+        <summary>如何把自己的小黄人短视频投稿到作品库？</summary>
+        <div class="faq-body">点击页面上的投稿入口，填写作品标题、类型与简介即可提交。审核通过后作品会出现在案例区，并附带完播率与互动数据供你复盘。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" id="subscribe">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>每周一封小黄人短视频灵感邮件</h2>
+        <p>包含本周新模板、热门案例拆解与选题建议，不发送广告，随时可退订。把你的邮箱留在下面，我们周一开始送达。</p>
+      </div>
+      <form class="cta-form" id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址">
+        <button class="btn btn-primary" type="submit">订阅</button>
+        <div class="form-note" id="formNote" role="status">我们只发送与小黄人短视频相关的内容。</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>小黄人短视频</h4>
+        <p style="font-size:.9rem">面向竖屏创作者的趣味内容品牌，提供小黄人短视频制作教程、素材模板与创作者社区支持。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#toolkit">制作教程</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#templates">素材模板</a></li>
+          <li><a href="#tips">剪辑技巧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#works">搞笑短剧</a></li>
+          <li><a href="#works">教程讲解</a></li>
+          <li><a href="#works">日常记录</a></li>
+          <li><a href="#works">道具测评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅灵感邮件</a></li>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小黄人短视频 · 保留所有权利</span>
+      <span>更新日期 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-backdrop" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorName">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭作者信息">✕</button>
+    <div class="avatar-row">
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=200&q=80" alt="小黄人短视频创作者林可的头像" loading="lazy">
+      <div>
+        <h3 id="authorName">林可 · 签约创作者</h3>
+        <div style="font-size:.84rem;color:#8a9382">专注竖屏短剧与小黄人短视频节奏研究</div>
+      </div>
+    </div>
+    <p>入行三年，累计发布 148 条小黄人短视频，擅长用三镜头完成反转结构。她主张「小黄人短视频的第一秒不需要交代背景，只需要给出冲突」。</p>
+    <p>代表作品集中在办公室与通勤场景，平均完播率 68%，长期开放素材与模板合作。</p>
+    <div class="hero-actions" style="margin-top:14px">
+      <button class="btn btn-primary" id="followBtn" type="button">+ 关注</button>
+      <button class="btn btn-ghost" id="modalShare" type="button">分享主页</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" id="submitClose" type="button" aria-label="关闭投稿入口">✕</button>
+    <h3 id="submitTitle">投稿你的小黄人短视频</h3>
+    <p>填写作品标题与简介，通过审核后会展示在案例区，并获得完播率与互动数据反馈。</p>
+    <form id="submitForm">
+      <input id="workTitle" type="text" placeholder="作品标题，例如：雨天等公交的反差" style="width:100%;border:1px solid #e2e5dc;border-radius:10px;padding:11px 14px;margin-bottom:10px;font:inherit" aria-label="作品标题">
+      <textarea id="workDesc" rows="3" placeholder="一句话简介你的小黄人短视频" style="width:100%;border:1px solid #e2e5dc;border-radius:10px;padding:11px 14px;margin-bottom:12px;font:inherit;resize:vertical" aria-label="作品简介"></textarea>
+      <button class="btn btn-primary" type="submit">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterChips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQ = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* likes & saves */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = Math.max(0, n - 1);
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var label = btn.querySelector('.label');
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.querySelector('span').textContent = '☆';
+        label.textContent = '收藏';
+      } else {
+        btn.classList.add('saved');
+        btn.querySelector('span').textContent = '★';
+        label.textContent = '已收藏';
+      }
+    });
+  });
+
+  /* share */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('已生成分享提示，可复制链接发给好友');
+    });
+  });
+
+  /* author modal */
+  var authorModal = document.getElementById('authorModal');
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      authorModal.classList.add('open');
+      document.getElementById('modalClose').focus();
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    authorModal.classList.remove('open');
+  });
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal) authorModal.classList.remove('open');
+  });
+
+  var followBtn = document.getElementById('followBtn');
+  followBtn.addEventListener('click', function(){
+    if(followBtn.textContent.indexOf('关注') > -1 && followBtn.textContent.indexOf('已') === -1){
+      followBtn.textContent = '已关注';
+      followBtn.style.background = '#e8f0ff';
+      followBtn.style.color = '#1b4bb8';
+      showToast('已关注该创作者');
+    } else {
+      followBtn.textContent = '+ 关注';
+      followBtn.style.background = '';
+      followBtn.style.color = '';
+      showToast('已取消关注');
+    }
+  });
+  document.getElementById('modalShare').addEventListener('click', function(){
+    showToast('开发者主页链接已准备好，可复制后分享');
+  });
+
+  /* copy link */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* submit modal */
+  var submitModal = document.getElementById('submitModal');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    submitModal.classList.add('open');
+    document.getElementById('workTitle').focus();
+  });
+  document.getElementById('submitClose').addEventListener('click', function(){
+    submitModal.classList.remove('open');
+  });
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal) submitModal.classList.remove('open');
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var t = document.getElementById('workTitle').value.trim();
+    if(!t){
+      showToast('请先填写作品标题');
+      return;
+    }
+    submitModal.classList.remove('open');
+    document.getElementById('submitForm').reset();
+    showToast('投稿已提交，审核结果会通过站内消息通知');
+  });
+
+  /* subscribe */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var note = document.getElementById('formNote');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      note.textContent = '邮箱格式似乎不正确，请检查后再提交。';
+      note.style.color = '#ffb4a2';
+      return;
+    }
+    note.textContent = '订阅成功，下周一将收到首封小黄人短视频灵感邮件。';
+    note.style.color = '#c8f0c0';
+    document.getElementById('subEmail').value = '';
+  });
+
+  /* to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* nav active state */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.setAttribute('aria-current', i === idx ? 'true' : 'false');
+    });
+  }, {passive:true});
+
+  /* close modals on esc */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      authorModal.classList.remove('open');
+      submitModal.classList.remove('open');
+    }
+  });
+})();
+</script>
+</body>
+</html>
